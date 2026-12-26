@@ -3,7 +3,7 @@
 ## Scope
 - Maintain the trio pet package, editable animation frames, offline preview and build tool.
 - Keep the sprite ID `ai-companion-trio` and v2 geometry: 1536 x 2288, cells 192 x 208.
-- Preserve third-party notices. Artwork is CC BY-NC-SA 4.0; original code is MIT.
+- Preserve third-party notices. Artwork is CC BY-NC-SA 4.0; original code and documentation use MITNC-1.0.
 - Keep scripts and configuration ASCII. Chinese is appropriate for user-facing documentation and preview text.
 
 ## Validation

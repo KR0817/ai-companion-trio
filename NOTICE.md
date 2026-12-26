@@ -41,6 +41,7 @@ share artwork adaptations under the same license. Upstream rights and notices
 remain in force. Assets are provided as-is without warranties; see the retained
 license texts for the full conditions and disclaimers.
 
-Original build/preview code and documentation are MIT licensed. This repository
+Original build and preview code and documentation are licensed under
+[MITNC-1.0](LICENSES/MITNC-1.0.txt). This repository
 does not include the original single-character packages, original reference
 images, private application code, or bundled plugin scripts.

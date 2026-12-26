@@ -2,7 +2,7 @@
 
 GPT 龙娘敲键盘，Claude 橙书娘翻书，DeepSeek 大肥鱼捧着一大碗白米饭——三个伙伴一起陪你工作。
 
-这是一个适配 **Codex 桌面版本地 v2 宠物格式**的社区同人桌宠。无需 API Key，动画和离线预览均在本地运行。代码采用 **MIT**；美术素材采用 **CC BY-NC-SA 4.0（署名、非商业性使用、相同方式共享）**。
+这是一个适配 **Codex 桌面版本地 v2 宠物格式**的社区同人桌宠。无需 API Key，动画和离线预览均在本地运行。原创代码和文档采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSES/MITNC-1.0.txt)。美术素材采用 **CC BY-NC-SA 4.0（署名、非商业性使用、相同方式共享）**。
 
 | 一起工作 | 一起跳跃 | 等你回来 |
 | :---: | :---: | :---: |
@@ -74,4 +74,4 @@ Windows PowerShell 激活命令为 `.\.venv\Scripts\Activate.ps1`；macOS/Linux 
 
 形象参考自 [weit0529/gpt-pet](https://github.com/weit0529/gpt-pet)、[fywdy/chatgpt-chibi-pets](https://github.com/fywdy/chatgpt-chibi-pets) 和 [Buds-2025/DeepSeek-pet](https://github.com/Buds-2025/DeepSeek-pet)。完整作者署名、固定版本、修改说明和原始声明见 [`NOTICE.md`](NOTICE.md)。
 
-本项目是非官方同人作品，与 OpenAI、Anthropic、DeepSeek 无隶属或背书关系。品牌名称仅用于识别角色来源。代码开放使用；美术素材保留上游的非商用要求。具体范围见 [`LICENSE`](LICENSE)。
+本项目是非官方同人作品，与 OpenAI、Anthropic、DeepSeek 无隶属或背书关系。品牌名称仅用于识别角色来源。美术素材保留上游的非商用要求。各项许可的适用范围见 [`LICENSE`](LICENSE)。

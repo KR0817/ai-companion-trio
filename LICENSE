@@ -6,7 +6,9 @@ Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
 The upstream reference artwork retains its respective license and attribution.
 
 Original code and documentation, excluding artwork, third-party notices and
-third-party license texts: MIT. See LICENSES/MIT.txt.
+third-party license texts: MIT + NO CLAUDE License (MITNC-1.0).
+See LICENSES/MITNC-1.0.txt for the full terms. LICENSES/MIT.txt records
+the license for earlier MIT releases only.
 
 The artwork is available for noncommercial sharing and adaptation with
 attribution and ShareAlike. It is not offered under a permissive commercial
